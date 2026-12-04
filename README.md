@@ -2,7 +2,9 @@ hey, i'm mariam :)
 
 computer engineering student @uWaterloo. generally interested in ic design, fpgas, and embedded systems. 
 
-prev: asic design & design verification @tesla autopilot working on the ai5 chip, asic dv @ untether ai, hardware lead @watonomous, and rtl design @watai.
+this winter and summer, i will be working on compute systems @MatX, and then on custom circuits @Apple
+
+prev: asic design & design verification @tesla autopilot working on the ai5 chip, asic dv/perf @ encharge ai, asic dv @ untether ai, hardware lead @watonomous, and rtl design @watai.
 
 outside of work, i'm normally building or learning - currently researching npu archirecture, and learning about hw performance!
 
