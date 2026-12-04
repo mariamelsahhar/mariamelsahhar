@@ -6,14 +6,14 @@ this winter and summer, i will be working on compute systems @MatX, and then on 
 
 prev: asic design & design verification @tesla autopilot working on the ai5 chip, asic dv/perf @ encharge ai, asic dv @ untether ai, hardware lead @watonomous, and rtl design @watai.
 
-outside of work, i'm normally building or learning - currently researching npu archirecture, and learning about hw performance!
-
-when i'm not working, you'll find me making playlists, exploring cities, writing, or swimming. [website]
+when i'm not working, you'll find me making playlists, exploring cities, writing, or swimming. [website](https://mariamelsahhar.me/)
 
 you can reach me by email: mariam.elsahhar@uwaterloo.ca, or [linkedin](https://www.linkedin.com/in/mariamelsahhar/)
 
 <!--
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=2ikv58itqpl1jp26d3r7l3nib&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=2ikv58itqpl1jp26d3r7l3nib&redirect=true)
+
+outside of work, i'm normally building or learning - currently researching npu archirecture, and learning about hw performance!
 
 
  <img  alt="Octocat logo" src="/octocat.png" width ="200" align="left"> 
